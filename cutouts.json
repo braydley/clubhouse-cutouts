@@ -1,0 +1,1181 @@
+[
+ {
+  "id": "daydrift-black",
+  "name": "Daydrift pleated trouser, black",
+  "brand": "Lululemon",
+  "slot": "Trousers",
+  "color": "Black / very dark navy under room lighting",
+  "webp": "webp/daydrift-black.webp",
+  "png": "png/daydrift-black.png"
+ },
+ {
+  "id": "p-imperfects-work-olive",
+  "name": "Workwear pant, olive green",
+  "brand": "Imperfects",
+  "slot": "Trousers",
+  "color": "Olive",
+  "webp": "webp/p-imperfects-work-olive.webp",
+  "png": "png/p-imperfects-work-olive.png"
+ },
+ {
+  "id": "p-imperfects-work-black",
+  "name": "Workwear pant, black (patch pockets)",
+  "brand": "Imperfects",
+  "slot": "Trousers",
+  "color": "Black",
+  "webp": "webp/p-imperfects-work-black.webp",
+  "png": "png/p-imperfects-work-black.png"
+ },
+ {
+  "id": "p-imperfects-work-stripe",
+  "name": "Workwear pant, blue hickory stripe",
+  "brand": "Imperfects",
+  "slot": "Trousers",
+  "color": "blue/white narrow stripe",
+  "webp": "webp/p-imperfects-work-stripe.webp",
+  "png": "png/p-imperfects-work-stripe.png"
+ },
+ {
+  "id": "vuori-kore-short-black",
+  "name": "Black Kore shorts",
+  "brand": "Vuori",
+  "slot": "Shorts",
+  "color": "Black",
+  "webp": "webp/vuori-kore-short-black.webp",
+  "png": "png/vuori-kore-short-black.png"
+ },
+ {
+  "id": "uniqlo-airism-tee-white",
+  "name": "White AIRism oversized tee",
+  "brand": "Uniqlo",
+  "slot": "Tee",
+  "color": "white",
+  "webp": "webp/uniqlo-airism-tee-white.webp",
+  "png": "png/uniqlo-airism-tee-white.png"
+ },
+ {
+  "id": "v3-ald-mockneck-ls",
+  "name": "Mock neck dime pocket long sleeve, grey",
+  "brand": "Aime Leon Dore",
+  "slot": "Tee",
+  "color": "Heather grey",
+  "webp": "webp/v3-ald-mockneck-ls.webp",
+  "png": "png/v3-ald-mockneck-ls.png"
+ },
+ {
+  "id": "v5-ald-ls-grey",
+  "name": "Long sleeve grey tee",
+  "brand": "Aime Leon Dore",
+  "slot": "Tee",
+  "color": "grey",
+  "webp": "webp/v5-ald-ls-grey.webp",
+  "png": "png/v5-ald-ls-grey.png"
+ },
+ {
+  "id": "v4-gq-la-tee",
+  "name": "Shop-logo tee, dark washed color",
+  "brand": "General Quarters",
+  "slot": "Tee",
+  "color": "dark brown",
+  "webp": "webp/v4-gq-la-tee.webp",
+  "png": "png/v4-gq-la-tee.png"
+ },
+ {
+  "id": "v4-allsaints-williams",
+  "name": "Williams graphic tee, charcoal",
+  "brand": "AllSaints",
+  "slot": "Tee",
+  "color": "charcoal",
+  "webp": "webp/v4-allsaints-williams.webp",
+  "png": "png/v4-allsaints-williams.png"
+ },
+ {
+  "id": "v3-ald-ny-shirt",
+  "name": "Yankees NY tee, navy",
+  "brand": "Aime Leon Dore",
+  "slot": "Tee",
+  "color": "Navy with cream NY emblem",
+  "webp": "webp/v3-ald-ny-shirt.webp",
+  "png": "png/v3-ald-ny-shirt.png"
+ },
+ {
+  "id": "v4-ferrari-tee",
+  "name": "Ferrari HP team tee, blue with cream collar",
+  "brand": "Puma x Ferrari",
+  "slot": "Tee",
+  "color": "royal blue",
+  "webp": "webp/v4-ferrari-tee.webp",
+  "png": "png/v4-ferrari-tee.png"
+ },
+ {
+  "id": "v3-corridor-polo",
+  "name": "Slate-blue piqu\u00e9 polo",
+  "brand": "Corridor",
+  "slot": "Polo",
+  "color": "Slate blue",
+  "webp": "webp/v3-corridor-polo.webp",
+  "png": "png/v3-corridor-polo.png"
+ },
+ {
+  "id": "v3-ald-ls-polo-rugby",
+  "name": "Long sleeve rugby, grey with white panel and script",
+  "brand": "Aime Leon Dore",
+  "slot": "Polo",
+  "color": "Grey / white panels",
+  "webp": "webp/v3-ald-ls-polo-rugby.webp",
+  "png": "png/v3-ald-ls-polo-rugby.png"
+ },
+ {
+  "id": "v3-jwa-navy-polo",
+  "name": "DRY Piqu\u00e9 Striped Polo Shirt \u2014 69 Navy (485565)",
+  "brand": "Uniqlo x JW Anderson",
+  "slot": "Polo",
+  "color": "Navy with cream horizontal stripes",
+  "webp": "webp/v3-jwa-navy-polo.webp",
+  "png": "png/v3-jwa-navy-polo.png"
+ },
+ {
+  "id": "v3-jwa-green-polo",
+  "name": "Green polo",
+  "brand": "Uniqlo x JW Anderson",
+  "slot": "Polo",
+  "color": "Muted green with cream horizontal stripes",
+  "webp": "webp/v3-jwa-green-polo.webp",
+  "png": "png/v3-jwa-green-polo.png"
+ },
+ {
+  "id": "v3-vintage-rl-polo-lightblue",
+  "name": "Dusty-pink/white narrow-stripe polo (probable 485566 12 Pink)",
+  "brand": "Uniqlo x JW Anderson",
+  "slot": "Polo",
+  "color": "Dusty pink / white fine stripes",
+  "webp": "webp/v3-vintage-rl-polo-lightblue.webp",
+  "png": "png/v3-vintage-rl-polo-lightblue.png"
+ },
+ {
+  "id": "v2-ald-golf-polo",
+  "name": "ALD Golf patterned short-sleeve wind quarter-zip, navy/grey",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Wind layer",
+  "color": "Navy / grey pattern",
+  "webp": "webp/v2-ald-golf-polo.webp",
+  "png": "png/v2-ald-golf-polo.png"
+ },
+ {
+  "id": "v3-daydream-polo",
+  "name": "Textured polo, slate blue",
+  "brand": "DayDream",
+  "slot": "Polo",
+  "color": "Muted slate blue",
+  "webp": "webp/v3-daydream-polo.webp",
+  "png": "png/v3-daydream-polo.png"
+ },
+ {
+  "id": "v1-puma-golf-polo",
+  "name": "Striped rugby polo, black with brown and tan stripes",
+  "brand": "Puma (golf collab)",
+  "slot": "Polo",
+  "color": "Black / charcoal with brown / tan horizontal bands",
+  "webp": "webp/v1-puma-golf-polo.webp",
+  "png": "png/v1-puma-golf-polo.png"
+ },
+ {
+  "id": "v1-naturclub-polo",
+  "name": "Cream tonal-logo short-sleeve polo (probable Studio Collection)",
+  "brand": "Gumtree Golf & Nature Club",
+  "slot": "Polo",
+  "color": "Cream",
+  "webp": "webp/v1-naturclub-polo.webp",
+  "png": "png/v1-naturclub-polo.png"
+ },
+ {
+  "id": "v2-white-quarterzip-ss",
+  "name": "Short-sleeve quarter zip, white, Buckets logo",
+  "brand": "Malbon Golf",
+  "slot": "Polo",
+  "color": "White with dark cuff trim",
+  "webp": "webp/v2-white-quarterzip-ss.webp",
+  "png": "png/v2-white-quarterzip-ss.png"
+ },
+ {
+  "id": "v1-metalwood-adidas",
+  "name": "Metalwood x adidas polo, sage and black",
+  "brand": "Metalwood Studio",
+  "slot": "Polo",
+  "color": "Sage / muted green with black",
+  "webp": "webp/v1-metalwood-adidas.webp",
+  "png": "png/v1-metalwood-adidas.png"
+ },
+ {
+  "id": "v2-nike-golf-polo-1",
+  "name": "Nike Golf polo, blue and white vertical stripe, crest",
+  "brand": "Nike",
+  "slot": "Polo",
+  "color": "Blue / white broad vertical stripes",
+  "webp": "webp/v2-nike-golf-polo-1.webp",
+  "png": "png/v2-nike-golf-polo-1.png"
+ },
+ {
+  "id": "v2-nike-golf-polo-2",
+  "name": "Nike Golf rugby polo, red and white stripe, navy collar",
+  "brand": "Nike",
+  "slot": "Polo",
+  "color": "Red / white / navy",
+  "webp": "webp/v2-nike-golf-polo-2.webp",
+  "png": "png/v2-nike-golf-polo-2.png"
+ },
+ {
+  "id": "v3-jwa-green-shirt",
+  "name": "Bright-green short-sleeve flag-logo polo (probable DRY Piqu\u00e9 482304)",
+  "brand": "Uniqlo x JW Anderson",
+  "slot": "Polo",
+  "color": "Bright medium green",
+  "webp": "webp/v3-jwa-green-shirt.webp",
+  "png": "png/v3-jwa-green-shirt.png"
+ },
+ {
+  "id": "v4-buckmason-fieldspec",
+  "name": "Field Spec crew, navy",
+  "brand": "Buck Mason",
+  "slot": "Knit",
+  "color": "navy",
+  "webp": "webp/v4-buckmason-fieldspec.webp",
+  "png": "png/v4-buckmason-fieldspec.png"
+ },
+ {
+  "id": "v5-ald-thermal",
+  "name": "Long-sleeve crew, grey with burgundy and cream shoulder stripes",
+  "brand": "Aime Leon Dore",
+  "slot": "Tee",
+  "color": "light grey; darker shoulder/sleeve stripes",
+  "webp": "webp/v5-ald-thermal.webp",
+  "png": "png/v5-ald-thermal.png"
+ },
+ {
+  "id": "v5-vintage-nike-stussy-hoodie",
+  "name": "Nike x St\u00fcssy pullover hoodie, grey heather",
+  "brand": "Nike x Stussy",
+  "slot": "Knit",
+  "color": "grey",
+  "webp": "webp/v5-vintage-nike-stussy-hoodie.webp",
+  "png": "png/v5-vintage-nike-stussy-hoodie.png"
+ },
+ {
+  "id": "v5-kith-ny-sweater",
+  "name": "NY color-block crewneck sweater, cream/navy/royal blue",
+  "brand": "Kith",
+  "slot": "Knit",
+  "color": "cream/navy/royal blue",
+  "webp": "webp/v5-kith-ny-sweater.webp",
+  "png": "png/v5-kith-ny-sweater.png"
+ },
+ {
+  "id": "v5-nyon-tee",
+  "name": "Yankees script crewneck, cream",
+  "brand": "New York or Nowhere",
+  "slot": "Knit",
+  "color": "cream",
+  "webp": "webp/v5-nyon-tee.webp",
+  "png": "png/v5-nyon-tee.png"
+ },
+ {
+  "id": "v5-travismathew-qz",
+  "name": "Quarter zip, black, Dodgers",
+  "brand": "TravisMathew",
+  "slot": "Knit",
+  "color": "black; blue Dodgers logo",
+  "webp": "webp/v5-travismathew-qz.webp",
+  "png": "png/v5-travismathew-qz.png"
+ },
+ {
+  "id": "v4-ferrari-hoodie",
+  "name": "Ferrari HP team hoodie, red",
+  "brand": "Puma x Ferrari",
+  "slot": "Knit",
+  "color": "red",
+  "webp": "webp/v4-ferrari-hoodie.webp",
+  "png": "png/v4-ferrari-hoodie.png"
+ },
+ {
+  "id": "v5-orslow-denim-jacket",
+  "name": "Chore coat, black with contrast ribbed collar (cloth unverified)",
+  "brand": "orSlow",
+  "slot": "Jacket",
+  "color": "black",
+  "webp": "webp/v5-orslow-denim-jacket.webp",
+  "png": "png/v5-orslow-denim-jacket.png"
+ },
+ {
+  "id": "v5-orslow-jacket",
+  "name": "Chore jacket, dark brown",
+  "brand": "orSlow",
+  "slot": "Jacket",
+  "color": "dark brown",
+  "webp": "webp/v5-orslow-jacket.webp",
+  "png": "png/v5-orslow-jacket.png"
+ },
+ {
+  "id": "v5-jwa-denim-jacket",
+  "name": "Denim jacket, light wash",
+  "brand": "Uniqlo x JW Anderson",
+  "slot": "Jacket",
+  "color": "light blue denim",
+  "webp": "webp/v5-jwa-denim-jacket.webp",
+  "png": "png/v5-jwa-denim-jacket.png"
+ },
+ {
+  "id": "v5-students-windbreaker",
+  "name": "Elmer Popover, Sand",
+  "brand": "Students Golf",
+  "slot": "Jacket",
+  "color": "tan; neon yellow-green",
+  "webp": "webp/v5-students-windbreaker.webp",
+  "png": "png/v5-students-windbreaker.png"
+ },
+ {
+  "id": "v2-sunset-golf-polo",
+  "name": "Fairway Fresh Golf Wind Vest, sunset landscape print",
+  "brand": "Nike",
+  "slot": "Jacket",
+  "color": "Pale blue / yellow / orange / black",
+  "webp": "webp/v2-sunset-golf-polo.webp",
+  "png": "png/v2-sunset-golf-polo.png"
+ },
+ {
+  "id": "s-converse-black",
+  "name": "Chuck Taylor low, black",
+  "brand": "Converse",
+  "slot": "Shoes",
+  "color": "black upper; white rubber heel/sole; black trim",
+  "webp": "webp/s-converse-black.webp",
+  "png": "png/s-converse-black.png"
+ },
+ {
+  "id": "s-black-moc",
+  "name": "Black moc-toe derby",
+  "brand": "Collegium",
+  "slot": "Shoes",
+  "color": "black upper/laces/sole; light insole with gold branding",
+  "webp": "webp/s-black-moc.webp",
+  "png": "png/s-black-moc.png"
+ },
+ {
+  "id": "s-docs-black",
+  "name": "Dr. Martens, black",
+  "brand": "Dr. Martens",
+  "slot": "Shoes",
+  "color": "black; yellow welt stitching; brown/tan interior",
+  "webp": "webp/s-docs-black.webp",
+  "png": "png/s-docs-black.png"
+ },
+ {
+  "id": "s-metalwood-bass",
+  "name": "Metalwood Studio \u00d7 G.H.BASS lace-up moc-toe shoe, black",
+  "brand": "Metalwood x G.H. Bass",
+  "slot": "Shoes",
+  "color": "black textured upper; black laces and sole",
+  "webp": "webp/s-metalwood-bass.webp",
+  "png": "png/s-metalwood-bass.png"
+ },
+ {
+  "id": "s-converse-white",
+  "name": "Chuck Taylor low, white",
+  "brand": "Converse",
+  "slot": "Shoes",
+  "color": "white/off-white upper; white rubber sole with red and dark trim",
+  "webp": "webp/s-converse-white.webp",
+  "png": "png/s-converse-white.png"
+ },
+ {
+  "id": "s-nb-white",
+  "name": "New Balance court sneaker, white/black",
+  "brand": "New Balance",
+  "slot": "Shoes",
+  "color": "White court upper with black heel/logo accents, IMG_0065 00:32\u201300:33.",
+  "webp": "webp/s-nb-white.webp",
+  "png": "png/s-nb-white.png"
+ },
+ {
+  "id": "s-ald-nb-navy",
+  "name": "Cream / navy New Balance",
+  "brand": "Aime Leon Dore x New Balance",
+  "slot": "Shoes",
+  "color": "cream/white body and sole; navy N/lining/heel",
+  "webp": "webp/s-ald-nb-navy.webp",
+  "png": "png/s-ald-nb-navy.png"
+ },
+ {
+  "id": "s-samba-black",
+  "name": "Samba, black",
+  "brand": "adidas",
+  "slot": "Shoes",
+  "color": "black; white stripes/laces; brown gum sole",
+  "webp": "webp/s-samba-black.webp",
+  "png": "png/s-samba-black.png"
+ },
+ {
+  "id": "s-nike-tan",
+  "name": "Nike everyday sneaker, tan/cream with gum sole",
+  "brand": "Nike",
+  "slot": "Shoes",
+  "color": "tan/beige upper; cream swoosh; gum-brown sole; bright blue heel pull",
+  "webp": "webp/s-nike-tan.webp",
+  "png": "png/s-nike-tan.png"
+ },
+ {
+  "id": "s-adidas-kith",
+  "name": "adidas x Kith, white/green",
+  "brand": "adidas x Kith",
+  "slot": "Shoes",
+  "color": "white/cream; grey stripes/toe panels; green heel; gum sole",
+  "webp": "webp/s-adidas-kith.webp",
+  "png": "png/s-adidas-kith.png"
+ },
+ {
+  "id": "s-salomon",
+  "name": "XT-6 type, white/grey",
+  "brand": "Salomon",
+  "slot": "Shoes",
+  "color": "cream/white; grey lines; pale translucent sole; black quick-lacing",
+  "webp": "webp/s-salomon.webp",
+  "png": "png/s-salomon.png"
+ },
+ {
+  "id": "s-nb-malbon",
+  "name": "New Balance \u00d7 Malbon shoe, white/green",
+  "brand": "New Balance x Malbon",
+  "slot": "Shoes",
+  "color": "White / green 550 with golf sole, IMG_0065 01:23.",
+  "webp": "webp/s-nb-malbon.webp",
+  "png": "png/s-nb-malbon.png"
+ },
+ {
+  "id": "h-cafe-la-marzocco",
+  "name": "Caf\u00e9 Leon Dore x La Marzocco cap, cream/tan",
+  "brand": "Aime Leon Dore",
+  "slot": "Hat",
+  "color": "cream crown; tan/caramel brim; dark green/black lettering",
+  "webp": "webp/h-cafe-la-marzocco.webp",
+  "png": "png/h-cafe-la-marzocco.png"
+ },
+ {
+  "id": "h-ald-unisphere-green",
+  "name": "Unisphere cap, green/white",
+  "brand": "Aime Leon Dore",
+  "slot": "Hat",
+  "color": "faded medium/olive green; cream/white Unisphere graphic",
+  "webp": "webp/h-ald-unisphere-green.webp",
+  "png": "png/h-ald-unisphere-green.png"
+ },
+ {
+  "id": "h-ralphs-coffee",
+  "name": "Ralph's Coffee cap, green",
+  "brand": "Ralph Lauren",
+  "slot": "Hat",
+  "color": "dark green; white lettering",
+  "webp": "webp/h-ralphs-coffee.webp",
+  "png": "png/h-ralphs-coffee.png"
+ },
+ {
+  "id": "h-ald-dodgers-green",
+  "name": "ALD x Dodgers dad hat, green",
+  "brand": "Aime Leon Dore",
+  "slot": "Hat",
+  "color": "dark green; white LA and side script",
+  "webp": "webp/h-ald-dodgers-green.webp",
+  "png": "png/h-ald-dodgers-green.png"
+ },
+ {
+  "id": "h-cafe-cream",
+  "name": "Caf\u00e9 Leon Dore dad hat, cream/green text",
+  "brand": "Aime Leon Dore",
+  "slot": "Hat",
+  "color": "cream/off-white; small green lettering",
+  "webp": "webp/h-cafe-cream.webp",
+  "png": "png/h-cafe-cream.png"
+ },
+ {
+  "id": "h-ald-yankees-green",
+  "name": "ALD x Yankees dad hat, green",
+  "brand": "Aime Leon Dore",
+  "slot": "Hat",
+  "color": "green; white NY",
+  "webp": "webp/h-ald-yankees-green.webp",
+  "png": "png/h-ald-yankees-green.png"
+ },
+ {
+  "id": "h-gumtree-ny-black",
+  "name": "Gumtree New York cap, black (tree logo)",
+  "brand": "Gumtree",
+  "slot": "Hat",
+  "color": "black; white branch/tree-style NY logo",
+  "webp": "webp/h-gumtree-ny-black.webp",
+  "png": "png/h-gumtree-ny-black.png"
+ },
+ {
+  "id": "h-ald-goretex",
+  "name": "Gore-Tex Unisphere cap, olive-grey/gold",
+  "brand": "Aime Leon Dore",
+  "slot": "Hat",
+  "color": "olive-grey/sage; gold/yellow Unisphere and GORE-TEX",
+  "webp": "webp/h-ald-goretex.webp",
+  "png": "png/h-ald-goretex.png"
+ },
+ {
+  "id": "h-ald-nb-friendship",
+  "name": "International Friendship Through Basketball cap, cream/green",
+  "brand": "ALD x New Balance",
+  "slot": "Hat",
+  "color": "cream; green brim and print",
+  "webp": "webp/h-ald-nb-friendship.webp",
+  "png": "png/h-ald-nb-friendship.png"
+ },
+ {
+  "id": "h-ald-yankees-black",
+  "name": "ALD x Yankees cap, black",
+  "brand": "Aime Leon Dore",
+  "slot": "Hat",
+  "color": "black; white NY and Aim\u00e9 Leon Dore side script",
+  "webp": "webp/h-ald-yankees-black.webp",
+  "png": "png/h-ald-yankees-black.png"
+ },
+ {
+  "id": "h-general-quarters-black",
+  "name": "Sales & Service patch cap, black",
+  "brand": "General Quarters",
+  "slot": "Hat",
+  "color": "black/charcoal; cream oval patch",
+  "webp": "webp/h-general-quarters-black.webp",
+  "png": "png/h-general-quarters-black.png"
+ },
+ {
+  "id": "h-puma-concolor",
+  "name": "PUMA \u00d7 Gumtree Conservation Dept. cap, taupe",
+  "brand": "PUMA x Gumtree Golf & Nature",
+  "slot": "Hat",
+  "color": "taupe/rose-brown; cream lettering",
+  "webp": "webp/h-puma-concolor.webp",
+  "png": "png/h-puma-concolor.png"
+ },
+ {
+  "id": "h-thats-golf",
+  "name": "That's Golf. cap, light blue",
+  "brand": "Metalwood",
+  "slot": "Hat",
+  "color": "bright medium/light blue; white lettering",
+  "webp": "webp/h-thats-golf.webp",
+  "png": "png/h-thats-golf.png"
+ },
+ {
+  "id": "h-stussy-black",
+  "name": "St\u00fcssy dad hat, black",
+  "brand": "St\u00fcssy",
+  "slot": "Hat",
+  "color": "black; white St\u00fcssy",
+  "webp": "webp/h-stussy-black.webp",
+  "png": "png/h-stussy-black.png"
+ },
+ {
+  "id": "h-whr-white",
+  "name": "Western Hydrodynamic Research cap, white/navy",
+  "brand": "Western Hydrodynamic Research",
+  "slot": "Hat",
+  "color": "white/cream crown; navy brim; dark lettering",
+  "webp": "webp/h-whr-white.webp",
+  "png": "png/h-whr-white.png"
+ },
+ {
+  "id": "h-dodgers-royal-47",
+  "name": "Dodgers LA dad hat, royal",
+  "brand": "'47",
+  "slot": "Hat",
+  "color": "royal blue; white LA; pale rear strap",
+  "webp": "webp/h-dodgers-royal-47.webp",
+  "png": "png/h-dodgers-royal-47.png"
+ },
+ {
+  "id": "h-kith-la-royal",
+  "name": "LA cap, royal blue",
+  "brand": "Kith",
+  "slot": "Hat",
+  "color": "royal blue; white LA",
+  "webp": "webp/h-kith-la-royal.webp",
+  "png": "png/h-kith-la-royal.png"
+ },
+ {
+  "id": "h-stussy-stone-trucker",
+  "name": "St\u00fcssy trucker, stone",
+  "brand": "St\u00fcssy",
+  "slot": "Hat",
+  "color": "stone/cream crown and brim; pale mesh; black St\u00fcssy",
+  "webp": "webp/h-stussy-stone-trucker.webp",
+  "png": "png/h-stussy-stone-trucker.png"
+ },
+ {
+  "id": "h-yankees-fitted-black",
+  "name": "Yankees fitted, black",
+  "brand": "New Era",
+  "slot": "Hat",
+  "color": "black; white NY",
+  "webp": "webp/h-yankees-fitted-black.webp",
+  "png": "png/h-yankees-fitted-black.png"
+ },
+ {
+  "id": "h-whr-black-trucker",
+  "name": "Western Hydrodynamic Research trucker, black",
+  "brand": "WHR",
+  "slot": "Hat",
+  "color": "washed black; white outline/script patch; black mesh",
+  "webp": "webp/h-whr-black-trucker.webp",
+  "png": "png/h-whr-black-trucker.png"
+ },
+ {
+  "id": "h-dodgers-fitted-1",
+  "name": "Dodgers fitted 59Fifty, royal",
+  "brand": "New Era",
+  "slot": "Hat",
+  "color": "royal blue; white LA/button",
+  "webp": "webp/h-dodgers-fitted-1.webp",
+  "png": "png/h-dodgers-fitted-1.png"
+ },
+ {
+  "id": "h-erewhon",
+  "name": "Erewhon Market trucker, black",
+  "brand": "Erewhon",
+  "slot": "Hat",
+  "color": "black front/mesh; white EREWHON MARKET",
+  "webp": "webp/h-erewhon.webp",
+  "png": "png/h-erewhon.png"
+ },
+ {
+  "id": "h-metalwood-black-trucker",
+  "name": "Metalwood Studio trucker, black/white mesh",
+  "brand": "Metalwood",
+  "slot": "Hat",
+  "color": "black front/brim; white outline text and contrast stitching; light mesh",
+  "webp": "webp/h-metalwood-black-trucker.webp",
+  "png": "png/h-metalwood-black-trucker.png"
+ },
+ {
+  "id": "h-metalwood-king",
+  "name": "King of the Green trucker, charcoal/cream",
+  "brand": "Metalwood",
+  "slot": "Hat",
+  "color": "charcoal; cream curved side panels; dark mesh; green small text",
+  "webp": "webp/h-metalwood-king.webp",
+  "png": "png/h-metalwood-king.png"
+ },
+ {
+  "id": "h-metalwood-adidas",
+  "name": "Metalwood x adidas cap, white",
+  "brand": "Metalwood",
+  "slot": "Hat",
+  "color": "white; black adidas trefoil and metalwood",
+  "webp": "webp/h-metalwood-adidas.webp",
+  "png": "png/h-metalwood-adidas.png"
+ },
+ {
+  "id": "h-49ers-vintage",
+  "name": "Vintage 49ers snapback, cream/red (Logo Athletic diamond)",
+  "brand": "Vintage",
+  "slot": "Hat",
+  "color": "cream crown; bright red brim; red/gold/black diamond stripes; NFL crest",
+  "webp": "webp/h-49ers-vintage.webp",
+  "png": "png/h-49ers-vintage.png"
+ },
+ {
+  "id": "h-golfsucks",
+  "name": "Golf Sucks 5-panel, black",
+  "brand": "Travis Mathew",
+  "slot": "Hat",
+  "color": "black; white Golf Sucks text",
+  "webp": "webp/h-golfsucks.webp",
+  "png": "png/h-golfsucks.png"
+ },
+ {
+  "id": "h-knicks-champs",
+  "name": "Knicks 2026 Finals Champions snapback, black",
+  "brand": "Kith",
+  "slot": "Hat",
+  "color": "black; large blue/orange/white graphic",
+  "webp": "webp/h-knicks-champs.webp",
+  "png": "png/h-knicks-champs.png"
+ },
+ {
+  "id": "sh-nike-golf-pleated-black",
+  "name": "Pleated golf shorts, black",
+  "brand": "Nike",
+  "slot": "Shorts",
+  "color": "Black",
+  "webp": "webp/sh-nike-golf-pleated-black.webp",
+  "png": "png/sh-nike-golf-pleated-black.png"
+ },
+ {
+  "id": "sh-nike-golf-pleated-navy",
+  "name": "Pleated golf shorts, navy",
+  "brand": "Nike",
+  "slot": "Shorts",
+  "color": "Navy",
+  "webp": "webp/sh-nike-golf-pleated-navy.webp",
+  "png": "png/sh-nike-golf-pleated-navy.png"
+ },
+ {
+  "id": "sh-vissla-cord-charcoal",
+  "name": "Corduroy drawstring shorts, charcoal",
+  "brand": "Vissla",
+  "slot": "Shorts",
+  "color": "Charcoal",
+  "webp": "webp/sh-vissla-cord-charcoal.webp",
+  "png": "png/sh-vissla-cord-charcoal.png"
+ },
+ {
+  "id": "sh-seager-black",
+  "name": "Elastic-waist shorts, black, cream/red patch",
+  "brand": "Seager",
+  "slot": "Shorts",
+  "color": "Black",
+  "webp": "webp/sh-seager-black.webp",
+  "png": "png/sh-seager-black.png"
+ },
+ {
+  "id": "bag-coach-loved-leather",
+  "name": "Large dark leather shoulder / sling bag",
+  "brand": "Coach",
+  "slot": "Bag",
+  "color": "Dark Brown / Black",
+  "webp": "webp/bag-coach-loved-leather.webp",
+  "png": "png/bag-coach-loved-leather.png"
+ },
+ {
+  "id": "bag-grams28-stealth-black",
+  "name": "Black pebbled leather backpack",
+  "brand": "GRAMS28",
+  "slot": "Bag",
+  "color": "Black",
+  "webp": "webp/bag-grams28-stealth-black.webp",
+  "png": "png/bag-grams28-stealth-black.png"
+ },
+ {
+  "id": "ordered-timberland-brown-three-eye",
+  "name": "Three-eye lug moc shoes, dark brown",
+  "brand": "Timberland",
+  "slot": "Shoes",
+  "color": "Dark brown",
+  "webp": "webp/ordered-timberland-brown-three-eye.webp",
+  "png": "png/ordered-timberland-brown-three-eye.png"
+ },
+ {
+  "id": "ordered-clarks-wallabee-lites-brown",
+  "name": "Wallabee Lites moc shoes, cognac leather",
+  "brand": "Clarks",
+  "slot": "Shoes",
+  "color": "Cognac brown",
+  "webp": "webp/ordered-clarks-wallabee-lites-brown.webp",
+  "png": "png/ordered-clarks-wallabee-lites-brown.png"
+ },
+ {
+  "id": "ordered-rams-ajd-blue-cord",
+  "name": "Rams corduroy snapback, royal blue/yellow",
+  "brand": "AJD",
+  "slot": "Hat",
+  "color": "Royal blue / yellow",
+  "webp": "webp/ordered-rams-ajd-blue-cord.webp",
+  "png": "png/ordered-rams-ajd-blue-cord.png"
+ },
+ {
+  "id": "photo151-rlx-navy-bear-knit",
+  "name": "Golfing Bear crewneck sweater, navy",
+  "brand": "RLX Ralph Lauren",
+  "slot": "Knit",
+  "color": "Deep navy with green, cream/grey and tan Bear motif",
+  "webp": "webp/photo151-rlx-navy-bear-knit.webp",
+  "png": "png/photo151-rlx-navy-bear-knit.png"
+ },
+ {
+  "id": "user-metalwood-butch-belt-black",
+  "name": "Butch leather belt, black",
+  "brand": "Metalwood Studio",
+  "slot": "Belt",
+  "color": "Black",
+  "webp": "webp/user-metalwood-butch-belt-black.webp",
+  "png": "png/user-metalwood-butch-belt-black.png"
+ },
+ {
+  "id": "ordered-ald-tnf-fleece-rugby-gold",
+  "name": "ALD / The North Face Fleece Rugby, Summit Gold",
+  "brand": "Aim\u00e9 Leon Dore \u00d7 The North Face",
+  "slot": "Fleece",
+  "color": "Summit Gold / cream collar",
+  "webp": "webp/ordered-ald-tnf-fleece-rugby-gold.webp",
+  "png": "png/ordered-ald-tnf-fleece-rugby-gold.png"
+ },
+ {
+  "id": "j146-patagonia-quilt-black",
+  "name": "Black quilted insulated jacket",
+  "brand": "Patagonia",
+  "slot": "Jacket",
+  "color": "Black / charcoal",
+  "webp": "webp/j146-patagonia-quilt-black.webp",
+  "png": "png/j146-patagonia-quilt-black.png"
+ },
+ {
+  "id": "j146-imperfects-black-chore",
+  "name": "Black rounded-collar chore jacket",
+  "brand": "Imperfects",
+  "slot": "Jacket",
+  "color": "Black",
+  "webp": "webp/j146-imperfects-black-chore.webp",
+  "png": "png/j146-imperfects-black-chore.png"
+ },
+ {
+  "id": "j146-imperfects-hickory-chore",
+  "name": "Blue hickory-stripe rounded-collar chore jacket",
+  "brand": "Imperfects",
+  "slot": "Jacket",
+  "color": "Blue / white fine hickory stripe",
+  "webp": "webp/j146-imperfects-hickory-chore.webp",
+  "png": "png/j146-imperfects-hickory-chore.png"
+ },
+ {
+  "id": "j146-deus-olive-utility",
+  "name": "Olive zip utility overshirt",
+  "brand": "Deus",
+  "slot": "Jacket",
+  "color": "Olive green with blue labels",
+  "webp": "webp/j146-deus-olive-utility.webp",
+  "png": "png/j146-deus-olive-utility.png"
+ },
+ {
+  "id": "w-rolex-cosmograph-white",
+  "name": "Cosmograph-family white dial",
+  "brand": "Rolex",
+  "slot": "Watch",
+  "color": "Silver / white",
+  "webp": "webp/w-rolex-cosmograph-white.webp",
+  "png": "png/w-rolex-cosmograph-white.png"
+ },
+ {
+  "id": "w-noah-timex-rectangular-gold",
+  "name": "Rectangular gold-tone watch",
+  "brand": "Noah x Timex",
+  "slot": "Watch",
+  "color": "Gold / cream",
+  "webp": "webp/w-noah-timex-rectangular-gold.webp",
+  "png": "png/w-noah-timex-rectangular-gold.png"
+ },
+ {
+  "id": "wish-015b7b3f8bc0e3087e8b",
+  "name": "Polo Golf crest collared wind pullover \u2014 forest green",
+  "brand": "Polo Golf Ralph Lauren",
+  "slot": "Jacket",
+  "color": "Deep forest green with red tartan Golf crest",
+  "webp": "webp/wish-015b7b3f8bc0e3087e8b.webp",
+  "png": "png/wish-015b7b3f8bc0e3087e8b.png"
+ },
+ {
+  "id": "wish-0b01d1ceb9ffc5154d04",
+  "name": "Ralph Lauren wool pleated trouser \u2014 olive green, 34x30",
+  "brand": "Ralph Lauren",
+  "slot": "Trousers",
+  "color": "Olive green",
+  "webp": "webp/wish-0b01d1ceb9ffc5154d04.webp",
+  "png": "png/wish-0b01d1ceb9ffc5154d04.png"
+ },
+ {
+  "id": "wish-180df9d82acdd477524b",
+  "name": "Uniqlo leather mesh (braided) belt \u2014 dark brown",
+  "brand": "Uniqlo",
+  "slot": "Belt",
+  "color": "Dark brown",
+  "webp": "webp/wish-180df9d82acdd477524b.webp",
+  "png": "png/wish-180df9d82acdd477524b.png"
+ },
+ {
+  "id": "wish-187fe9aceb4dc6bdbc06",
+  "name": "Barbour Classic Bedale \u2014 Olive",
+  "brand": "Barbour",
+  "slot": "Jacket",
+  "color": "olive",
+  "webp": "webp/wish-187fe9aceb4dc6bdbc06.webp",
+  "png": "png/wish-187fe9aceb4dc6bdbc06.png"
+ },
+ {
+  "id": "wish-22d4f42a5c20d07b4b13",
+  "name": "J.Crew marled cotton Oarsman rollneck",
+  "brand": "J.Crew",
+  "slot": "Knit",
+  "color": "",
+  "webp": "webp/wish-22d4f42a5c20d07b4b13.webp",
+  "png": "png/wish-22d4f42a5c20d07b4b13.png"
+ },
+ {
+  "id": "wish-32567fb68fdd3e7fa144",
+  "name": "Ledbury pocketless chambray shirt \u2014 light blue, L",
+  "brand": "Ledbury",
+  "slot": "Shirt",
+  "color": "Light blue",
+  "webp": "webp/wish-32567fb68fdd3e7fa144.webp",
+  "png": "png/wish-32567fb68fdd3e7fa144.png"
+ },
+ {
+  "id": "wish-32b9fd4f2944ff057866",
+  "name": "ALD / Olympiacos F.C. Nylon Quarter Zip Pullover \u2014 Coconut Milk Multi",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Jacket",
+  "color": "Coconut Milk Multi (cream base)",
+  "webp": "webp/wish-32b9fd4f2944ff057866.webp",
+  "png": "png/wish-32b9fd4f2944ff057866.png"
+ },
+ {
+  "id": "wish-3b16a4d3a4c938d38daa",
+  "name": "Sunbrella Zip Tote \u2014 Chestnut (Armoury exclusive)",
+  "brand": "The Armoury by Frank Clegg",
+  "slot": "Bag",
+  "color": "Chestnut: tan Sunbrella canvas body with brown leather trim and handles",
+  "webp": "webp/wish-3b16a4d3a4c938d38daa.webp",
+  "png": "png/wish-3b16a4d3a4c938d38daa.png"
+ },
+ {
+  "id": "wish-450fb8d7f340f9587429",
+  "name": "Striped Crest Quarter Zip \u2014 Pristine Multi / cream with navy stripes",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Sweatshirt",
+  "color": "Pristine Multi / cream with navy stripes",
+  "webp": "webp/wish-450fb8d7f340f9587429.webp",
+  "png": "png/wish-450fb8d7f340f9587429.png"
+ },
+ {
+  "id": "wish-478fd632cde69b6c522c",
+  "name": "Logo tote \u2014 off-white",
+  "brand": "Pas Normal Studios",
+  "slot": "Bag",
+  "color": "Off-white",
+  "webp": "webp/wish-478fd632cde69b6c522c.webp",
+  "png": "png/wish-478fd632cde69b6c522c.png"
+ },
+ {
+  "id": "wish-485a23b74d66d1ab69ae",
+  "name": "Lauren Ralph Lauren wool pleated trouser \u2014 grey, 33\u00d730",
+  "brand": "Lauren Ralph Lauren",
+  "slot": "Trousers",
+  "color": "Grey",
+  "webp": "webp/wish-485a23b74d66d1ab69ae.webp",
+  "png": "png/wish-485a23b74d66d1ab69ae.png"
+ },
+ {
+  "id": "wish-4cd3023edb0d4c728254",
+  "name": "Polo Golf cable-knit crewneck with golf crest \u2014 navy, XL (deadstock)",
+  "brand": "Polo Golf Ralph Lauren",
+  "slot": "Knit",
+  "color": "Navy with red golf crest",
+  "webp": "webp/wish-4cd3023edb0d4c728254.webp",
+  "png": "png/wish-4cd3023edb0d4c728254.png"
+ },
+ {
+  "id": "wish-4d8b412a2b4421be5a6c",
+  "name": "Zara penny dress loafers \u2014 chocolate",
+  "brand": "Zara",
+  "slot": "Shoes",
+  "color": "Chocolate (dark brown)",
+  "webp": "webp/wish-4d8b412a2b4421be5a6c.webp",
+  "png": "png/wish-4d8b412a2b4421be5a6c.png"
+ },
+ {
+  "id": "wish-54dbdcffec8c08b14c37",
+  "name": "Polo golf-crest cable sweater with polo collar \u2014 blue, XL",
+  "brand": "Polo Ralph Lauren",
+  "slot": "Knit",
+  "color": "Blue (reads royal to near-navy) with red golf crest",
+  "webp": "webp/wish-54dbdcffec8c08b14c37.webp",
+  "png": "png/wish-54dbdcffec8c08b14c37.png"
+ },
+ {
+  "id": "wish-55a4fb631b24b2e17142",
+  "name": "ALD NY Highlanders ribbed wool crewneck \u2014 Navy Blazer, XL",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Knit",
+  "color": "Navy",
+  "webp": "webp/wish-55a4fb631b24b2e17142.webp",
+  "png": "png/wish-55a4fb631b24b2e17142.png"
+ },
+ {
+  "id": "wish-621bbea3c264b0c8b00d",
+  "name": "Crest Rugby \u2014 Pine Grove",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Knit",
+  "color": "Pine Grove",
+  "webp": "webp/wish-621bbea3c264b0c8b00d.webp",
+  "png": "png/wish-621bbea3c264b0c8b00d.png"
+ },
+ {
+  "id": "wish-6624bf072939b8112601",
+  "name": "Long-Sleeve Unisphere Waffle Thermal \u2014 Naval Academy navy",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Tee",
+  "color": "Naval Academy / navy with light Unisphere graphics",
+  "webp": "webp/wish-6624bf072939b8112601.webp",
+  "png": "png/wish-6624bf072939b8112601.png"
+ },
+ {
+  "id": "wish-71fd4e34a754e3ae3628",
+  "name": "Corduroy Unisphere Hat \u2014 Navy Blazer",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Hat",
+  "color": "Navy Blazer (navy) corduroy",
+  "webp": "webp/wish-71fd4e34a754e3ae3628.webp",
+  "png": "png/wish-71fd4e34a754e3ae3628.png"
+ },
+ {
+  "id": "wish-74a9c6dffed3d7e102c2",
+  "name": "ALD / New Balance Made in USA 1300 \u2014 Navy / yellow",
+  "brand": "Aim\u00e9 Leon Dore / New Balance",
+  "slot": "Shoes",
+  "color": "Navy with yellow heel accents and pale laces",
+  "webp": "webp/wish-74a9c6dffed3d7e102c2.webp",
+  "png": "png/wish-74a9c6dffed3d7e102c2.png"
+ },
+ {
+  "id": "wish-7b4586bec567b2ad3a7b",
+  "name": "Crest Rugby \u2014 Equestrian Red",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Polo",
+  "color": "Equestrian Red / red body, pale collar, black crest",
+  "webp": "webp/wish-7b4586bec567b2ad3a7b.webp",
+  "png": "png/wish-7b4586bec567b2ad3a7b.png"
+ },
+ {
+  "id": "wish-8b91cbe715d6640cfb96",
+  "name": "Alejandro Tote \u2014 black leather",
+  "brand": "Il Bisonte \u00d7 Todd Snyder",
+  "slot": "Bag",
+  "color": "Black",
+  "webp": "webp/wish-8b91cbe715d6640cfb96.webp",
+  "png": "png/wish-8b91cbe715d6640cfb96.png"
+ },
+ {
+  "id": "wish-8be3eef6900cb81d883d",
+  "name": "Vintage 90s Polo Ralph Lauren flag wool sweater \u2014 navy, XL",
+  "brand": "Polo Ralph Lauren",
+  "slot": "Knit",
+  "color": "Navy",
+  "webp": "webp/wish-8be3eef6900cb81d883d.webp",
+  "png": "png/wish-8be3eef6900cb81d883d.png"
+ },
+ {
+  "id": "wish-9099abb1eabb6f65a8b4",
+  "name": "Banana Republic wool-blend tweed trouser \u2014 brown, 33\u00d730",
+  "brand": "Banana Republic",
+  "slot": "Trousers",
+  "color": "Brown",
+  "webp": "webp/wish-9099abb1eabb6f65a8b4.webp",
+  "png": "png/wish-9099abb1eabb6f65a8b4.png"
+ },
+ {
+  "id": "wish-99902b9ff1e12c89491d",
+  "name": "Striped Crest Quarter Zip \u2014 Navy Blazer Multi / navy with cream stripes",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Sweatshirt",
+  "color": "Navy Blazer Multi / navy with cream stripes",
+  "webp": "webp/wish-99902b9ff1e12c89491d.webp",
+  "png": "png/wish-99902b9ff1e12c89491d.png"
+ },
+ {
+  "id": "wish-9ff1f3ad47fdb81e34c0",
+  "name": "Polo Ralph Lauren Hammond pleated chino \u2014 brown, 33\u00d730",
+  "brand": "Polo Ralph Lauren",
+  "slot": "Trousers",
+  "color": "Brown, Brown pleats with a navy knit or white tee.",
+  "webp": "webp/wish-9ff1f3ad47fdb81e34c0.webp",
+  "png": "png/wish-9ff1f3ad47fdb81e34c0.png"
+ },
+ {
+  "id": "wish-a52cb0e3e60baffe9668",
+  "name": "Mott Messenger 38 \u2014 black",
+  "brand": "Coach",
+  "slot": "Bag",
+  "color": "Black / brown",
+  "webp": "webp/wish-a52cb0e3e60baffe9668.webp",
+  "png": "png/wish-a52cb0e3e60baffe9668.png"
+ },
+ {
+  "id": "wish-af25335ce9e2de79cfdc",
+  "name": "Journal satchel \u2014 black denim canvas",
+  "brand": "A.P.C.",
+  "slot": "Bag",
+  "color": "Black denim canvas",
+  "webp": "webp/wish-af25335ce9e2de79cfdc.webp",
+  "png": "png/wish-af25335ce9e2de79cfdc.png"
+ },
+ {
+  "id": "ald-unisphere-botanical-green-20261023",
+  "name": "Unisphere Hat \u2014 Botanical Green",
+  "brand": "Aim\u00e9 Leon Dore",
+  "slot": "Hat",
+  "color": "Botanical Green",
+  "webp": "webp/ald-unisphere-botanical-green-20261023.webp",
+  "png": "png/ald-unisphere-botanical-green-20261023.png"
+ },
+ {
+  "id": "wish-d1d3e6ed0a7da9f55414",
+  "name": "Weekend Tote",
+  "brand": "Alex Mill",
+  "slot": "Bag",
+  "color": "Green (military olive)",
+  "webp": "webp/wish-d1d3e6ed0a7da9f55414.webp",
+  "png": "png/wish-d1d3e6ed0a7da9f55414.png"
+ },
+ {
+  "id": "wish-d1ee6e1e589a2d17521f",
+  "name": "Leather Dopp Kit \u2014 Caff\u00e8 brown (cable bag)",
+  "brand": "Il Bisonte",
+  "slot": "Bag",
+  "color": "Caff\u00e8 (dark brown)",
+  "webp": "webp/wish-d1ee6e1e589a2d17521f.webp",
+  "png": "png/wish-d1ee6e1e589a2d17521f.png"
+ },
+ {
+  "id": "wish-d448d80971beaa80631e",
+  "name": "Vintage Alps Fair Isle V-neck \u2014 blue, L",
+  "brand": "Alps",
+  "slot": "Knit",
+  "color": "Blue",
+  "webp": "webp/wish-d448d80971beaa80631e.webp",
+  "png": "png/wish-d448d80971beaa80631e.png"
+ },
+ {
+  "id": "wish-d9089e83ca938f8a73c8",
+  "name": "Long-sleeve textured knit henley \u2014 cream ivory, L",
+  "brand": "Polo Ralph Lauren",
+  "slot": "Tee",
+  "color": "Cream ivory",
+  "webp": "webp/wish-d9089e83ca938f8a73c8.webp",
+  "png": "png/wish-d9089e83ca938f8a73c8.png"
+ },
+ {
+  "id": "wish-e7f9a8607e0c8b29319b",
+  "name": "Polo Ralph Lauren taupe suede blouson",
+  "brand": "Polo Ralph Lauren",
+  "slot": "Jacket",
+  "color": "taupe",
+  "webp": "webp/wish-e7f9a8607e0c8b29319b.webp",
+  "png": "png/wish-e7f9a8607e0c8b29319b.png"
+ },
+ {
+  "id": "wish-f37d4b20af557a49caf3",
+  "name": "Bullhead chronograph, gold \u2014 the Cliff Booth watch",
+  "brand": "Citizen",
+  "slot": "Watch",
+  "color": "Gold-tone case, gold dial, black subdials (panda)",
+  "webp": "webp/wish-f37d4b20af557a49caf3.webp",
+  "png": "png/wish-f37d4b20af557a49caf3.png"
+ },
+ {
+  "id": "wish-fef11761acfbaae2ae1c",
+  "name": "Leather City Derby \u2014 brown",
+  "brand": "Todd Snyder",
+  "slot": "Shoes",
+  "color": "Brown smooth leather, black lug sole",
+  "webp": "webp/wish-fef11761acfbaae2ae1c.webp",
+  "png": "png/wish-fef11761acfbaae2ae1c.png"
+ }
+]
