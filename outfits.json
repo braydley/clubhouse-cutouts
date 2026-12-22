@@ -52,6 +52,193 @@
     }
    ],
    "note": "Leave the quilt open and the chambray collar outside the V. The jacket comes off by noon and the rest still works."
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Burgundy and grey",
+   "img": "2026-12-24.jpg",
+   "sq": "2026-12-24-sq.jpg",
+   "asset": "7a779d0967729d2b1da7d744858e1652",
+   "pieces": [
+    {
+     "role": "Knit",
+     "name": "Burgundy embroidered crew",
+     "short": "Burgundy knit",
+     "id": "v5-ald-sweater",
+     "app": "v5-ald-sweater"
+    },
+    {
+     "role": "Shirt",
+     "name": "White oxford shirt",
+     "short": "white oxford",
+     "id": "user-amazon-white-oxford",
+     "app": "user-amazon-white-oxford"
+    },
+    {
+     "role": "Trousers",
+     "name": "Grey pleated trousers",
+     "short": "grey pleats",
+     "id": "m-polo-grey-pleated",
+     "app": "wish-485a23b74d66d1ab69ae"
+    },
+    {
+     "role": "Shoes",
+     "name": "Black penny loafers",
+     "short": "penny loafers",
+     "id": "s-allsaints-loafer",
+     "app": "s-allsaints-loafer"
+    },
+    {
+     "role": "Watch",
+     "name": "Steel Cartier Santos",
+     "short": "Santos",
+     "id": "w-cartier-square-bracelet",
+     "app": "w-cartier-square-bracelet"
+    }
+   ],
+   "note": "Let the shirt collar stand up out of the crew neck and show a sliver of white cuff. The knit is the one statement."
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Blue over green",
+   "img": "2026-12-25.jpg",
+   "sq": "2026-12-25-sq.jpg",
+   "asset": "51a9db5cfb7e960c1f03121d58edba65",
+   "pieces": [
+    {
+     "role": "Knit",
+     "name": "Blue collared cable knit",
+     "short": "Blue cable knit",
+     "id": "m-rlgolf-blue-cable-collared",
+     "app": "wish-54dbdcffec8c08b14c37"
+    },
+    {
+     "role": "Tee",
+     "name": "White tee",
+     "short": "white tee",
+     "id": "v3-gu-white-tee",
+     "app": "v3-gu-white-tee"
+    },
+    {
+     "role": "Trousers",
+     "name": "Green pleated Daydrift",
+     "short": "green pleats",
+     "id": "m-daydrift-pleated-green",
+     "app": ""
+    },
+    {
+     "role": "Shoes",
+     "name": "Black moc-toe derby",
+     "short": "black moc derbies",
+     "id": "s-black-moc",
+     "app": "s-black-moc"
+    },
+    {
+     "role": "Watch",
+     "name": "Omega Speedmaster Reduced",
+     "short": "Omega",
+     "id": "w-omega-speedmaster-black",
+     "app": "w-omega-speedmaster-black"
+    }
+   ],
+   "note": "Leave the top button open so the tee shows, and let the knit sit over the waistband, untucked."
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Grey crew and olive",
+   "img": "2026-12-26.jpg",
+   "sq": "2026-12-26-sq.jpg",
+   "asset": "20f4ebbac8ae8c12f10f4cec02e6e558",
+   "pieces": [
+    {
+     "role": "Jacket",
+     "name": "Olive-brown zip jacket",
+     "short": "Olive jacket",
+     "id": "j146-uniqlo-olive-blouson",
+     "app": "j146-uniqlo-olive-blouson"
+    },
+    {
+     "role": "Knit",
+     "name": "Grey lambswool crew",
+     "short": "grey crew",
+     "id": "m-uq-lamb-crew",
+     "app": ""
+    },
+    {
+     "role": "Tee",
+     "name": "White tee",
+     "short": "white tee",
+     "id": "v3-gu-white-tee",
+     "app": "v3-gu-white-tee"
+    },
+    {
+     "role": "Jeans",
+     "name": "Washed black orSlow jean",
+     "short": "black orSlow",
+     "id": "p-orslow-black-jean",
+     "app": "p-orslow-black-jean"
+    },
+    {
+     "role": "Shoes",
+     "name": "Cognac Wallabee Lites",
+     "short": "Wallabees",
+     "id": "ordered-clarks-wallabee-lites-brown",
+     "app": "ordered-clarks-wallabee-lites-brown"
+    },
+    {
+     "role": "Watch",
+     "name": "Gold Citizen Bullhead",
+     "short": "Bullhead",
+     "id": "m-citizen-bullhead-gold",
+     "app": "wish-f37d4b20af557a49caf3"
+    }
+   ],
+   "note": "Wear the jacket open and let the tee show at the neck. The cognac shoes are the one bright note."
+  },
+  {
+   "date": "2026-12-27",
+   "name": "Pine rugby, tucked",
+   "img": "2026-12-27.jpg",
+   "sq": "2026-12-27-sq.jpg",
+   "asset": "48a26a822d913f461fa3a718fb120a63",
+   "pieces": [
+    {
+     "role": "Rugby",
+     "name": "Pine crest rugby",
+     "short": "Pine rugby",
+     "id": "m-ald-crest-rugby-pine",
+     "app": "wish-621bbea3c264b0c8b00d"
+    },
+    {
+     "role": "Belt",
+     "name": "Brown braided belt",
+     "short": "braided belt",
+     "id": "m-uniqlo-leather-mesh-belt",
+     "app": "wish-180df9d82acdd477524b"
+    },
+    {
+     "role": "Jeans",
+     "name": "orSlow 105, classic blue",
+     "short": "orSlow 105",
+     "id": "m-orslow-105-classic-blue",
+     "app": ""
+    },
+    {
+     "role": "Shoes",
+     "name": "Black Sambas",
+     "short": "Sambas",
+     "id": "s-samba-black",
+     "app": "s-samba-black"
+    },
+    {
+     "role": "Watch",
+     "name": "Steel Cartier Santos",
+     "short": "Santos",
+     "id": "w-cartier-square-bracelet",
+     "app": "w-cartier-square-bracelet"
+    }
+   ],
+   "note": "Tuck the rugby all the way in and let the braided belt show. The black shoes keep it off the golf course."
   }
  ]
 }
