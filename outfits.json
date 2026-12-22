@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "outfits": [
+  {
+   "date": "2026-12-23",
+   "name": "Quilt and chambray",
+   "img": "2026-12-23.jpg",
+   "sq": "2026-12-23-sq.jpg",
+   "asset": "",
+   "pieces": [
+    {
+     "role": "Jacket",
+     "name": "Navy quilted jacket",
+     "short": "Navy quilt",
+     "id": "j146-aquascutum-navy-quilt",
+     "app": "j146-aquascutum-navy-quilt"
+    },
+    {
+     "role": "Knit",
+     "name": "Grey lambswool V-neck",
+     "short": "grey V-neck",
+     "id": "m-uq-lamb-v",
+     "app": ""
+    },
+    {
+     "role": "Shirt",
+     "name": "Blue chambray shirt",
+     "short": "chambray",
+     "id": "m-ledbury-chambray",
+     "app": "wish-32567fb68fdd3e7fa144"
+    },
+    {
+     "role": "Trousers",
+     "name": "Brown pleated Daydrift",
+     "short": "brown pleats",
+     "id": "m-daydrift-pleated-brown",
+     "app": ""
+    },
+    {
+     "role": "Shoes",
+     "name": "Brown City Derby",
+     "short": "City Derbies",
+     "id": "m-ts-city-derby-brown",
+     "app": "wish-fef11761acfbaae2ae1c"
+    },
+    {
+     "role": "Watch",
+     "name": "Gold Citizen Bullhead",
+     "short": "Bullhead",
+     "id": "m-citizen-bullhead-gold",
+     "app": "wish-f37d4b20af557a49caf3"
+    }
+   ],
+   "note": "Leave the quilt open and the chambray collar outside the V. The jacket comes off by noon and the rest still works."
+  }
+ ]
+}
