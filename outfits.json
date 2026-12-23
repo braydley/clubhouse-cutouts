@@ -51,7 +51,62 @@
      "app": "wish-f37d4b20af557a49caf3"
     }
    ],
-   "note": "Leave the quilt open and the chambray collar outside the V. The jacket comes off by noon and the rest still works."
+   "note": "Leave the quilt open and the chambray collar outside the V. The jacket comes off by noon and the rest still works.",
+   "second": {
+    "name": "Bedale and navy",
+    "img": "2026-12-23-b.jpg",
+    "sq": "2026-12-23-b-sq.jpg",
+    "asset": "54b848041dccdf12b15b05df4e47faf5",
+    "pieces": [
+     {
+      "role": "Jacket",
+      "name": "Olive waxed Bedale",
+      "short": "Olive Bedale",
+      "id": "m-barbour-bedale",
+      "app": ""
+     },
+     {
+      "role": "Knit",
+      "name": "Navy crewneck",
+      "short": "navy crew",
+      "id": "v4-buckmason-fieldspec",
+      "app": "v4-buckmason-fieldspec"
+     },
+     {
+      "role": "Shirt",
+      "name": "Blue chambray shirt",
+      "short": "chambray",
+      "id": "m-ledbury-chambray",
+      "app": "wish-32567fb68fdd3e7fa144"
+     },
+     {
+      "role": "Trousers",
+      "name": "Brown pleated Daydrift",
+      "short": "brown pleats",
+      "id": "m-daydrift-pleated-brown",
+      "app": ""
+     },
+     {
+      "role": "Shoes",
+      "name": "Brown City Derby",
+      "short": "City Derbies",
+      "id": "m-ts-city-derby-brown",
+      "app": "wish-fef11761acfbaae2ae1c"
+     },
+     {
+      "role": "Watch",
+      "name": "Gold Citizen Bullhead",
+      "short": "Bullhead",
+      "id": "m-citizen-bullhead-gold",
+      "app": "wish-f37d4b20af557a49caf3"
+     }
+    ],
+    "note": "Same trousers and shirt: change the jacket and the knit. Waxed cotton takes the rain.",
+    "suits": [
+     "rain",
+     "cooler"
+    ]
+   }
   },
   {
    "date": "2026-12-24",
@@ -96,7 +151,62 @@
      "app": "w-cartier-square-bracelet"
     }
    ],
-   "note": "Let the shirt collar stand up out of the crew neck and show a sliver of white cuff. The knit is the one statement."
+   "note": "Let the shirt collar stand up out of the crew neck and show a sliver of white cuff. The knit is the one statement.",
+   "second": {
+    "name": "Black shell and grey",
+    "img": "2026-12-24-b.jpg",
+    "sq": "2026-12-24-b-sq.jpg",
+    "asset": "23e2b1c9e35b6905cffadb47f212e326",
+    "pieces": [
+     {
+      "role": "Jacket",
+      "name": "Black Gore-Tex shell",
+      "short": "Black shell",
+      "id": "j146-stussy-goretex-black",
+      "app": "j146-stussy-goretex-black"
+     },
+     {
+      "role": "Knit",
+      "name": "Slate navy crew",
+      "short": "navy crew",
+      "id": "photo150-madewell-navy-crew",
+      "app": "photo150-madewell-navy-crew"
+     },
+     {
+      "role": "Shirt",
+      "name": "White oxford shirt",
+      "short": "white oxford",
+      "id": "user-amazon-white-oxford",
+      "app": "user-amazon-white-oxford"
+     },
+     {
+      "role": "Trousers",
+      "name": "Grey pleated trousers",
+      "short": "grey pleats",
+      "id": "m-polo-grey-pleated",
+      "app": "wish-485a23b74d66d1ab69ae"
+     },
+     {
+      "role": "Shoes",
+      "name": "Black leather lace-ups",
+      "short": "black Docs",
+      "id": "s-docs-black",
+      "app": "s-docs-black"
+     },
+     {
+      "role": "Watch",
+      "name": "Steel Cartier Santos",
+      "short": "Santos",
+      "id": "w-cartier-square-bracelet",
+      "app": "w-cartier-square-bracelet"
+     }
+    ],
+    "note": "Same shirt and trousers: the shell and the lug soles take the rain, so the loafers stay home.",
+    "suits": [
+     "rain",
+     "cooler"
+    ]
+   }
   },
   {
    "date": "2026-12-25",
@@ -141,7 +251,62 @@
      "app": "w-omega-speedmaster-black"
     }
    ],
-   "note": "Leave the top button open so the tee shows, and let the knit sit over the waistband, untucked."
+   "note": "Leave the top button open so the tee shows, and let the knit sit over the waistband, untucked.",
+   "second": {
+    "name": "Long black coat",
+    "img": "2026-12-25-b.jpg",
+    "sq": "2026-12-25-b-sq.jpg",
+    "asset": "3359062403f44ae935033c1d009481a1",
+    "pieces": [
+     {
+      "role": "Coat",
+      "name": "Long black work coat",
+      "short": "Black coat",
+      "id": "j146-stussy-workgear-black-coat",
+      "app": "j146-stussy-workgear-black-coat"
+     },
+     {
+      "role": "Knit",
+      "name": "Black textured crew",
+      "short": "black crew",
+      "id": "v5-gu-sweaters",
+      "app": "v5-gu-sweaters"
+     },
+     {
+      "role": "Tee",
+      "name": "White tee",
+      "short": "white tee",
+      "id": "v3-gu-white-tee",
+      "app": "v3-gu-white-tee"
+     },
+     {
+      "role": "Trousers",
+      "name": "Green pleated Daydrift",
+      "short": "green pleats",
+      "id": "m-daydrift-pleated-green",
+      "app": ""
+     },
+     {
+      "role": "Shoes",
+      "name": "Black moc-toe derby",
+      "short": "black moc derbies",
+      "id": "s-black-moc",
+      "app": "s-black-moc"
+     },
+     {
+      "role": "Watch",
+      "name": "Omega Speedmaster Reduced",
+      "short": "Omega",
+      "id": "w-omega-speedmaster-black",
+      "app": "w-omega-speedmaster-black"
+     }
+    ],
+    "note": "Same trousers and shoes: all black on top lets the green be the one color.",
+    "suits": [
+     "rain",
+     "cooler"
+    ]
+   }
   },
   {
    "date": "2026-12-26",
@@ -193,7 +358,62 @@
      "app": "wish-f37d4b20af557a49caf3"
     }
    ],
-   "note": "Wear the jacket open and let the tee show at the neck. The cognac shoes are the one bright note."
+   "note": "Wear the jacket open and let the tee show at the neck. The cognac shoes are the one bright note.",
+   "second": {
+    "name": "Bedale and grey",
+    "img": "2026-12-26-b.jpg",
+    "sq": "2026-12-26-b-sq.jpg",
+    "asset": "b9cc16c153990d33a2828c0c6ef7f8cc",
+    "pieces": [
+     {
+      "role": "Jacket",
+      "name": "Olive waxed Bedale",
+      "short": "Olive Bedale",
+      "id": "m-barbour-bedale",
+      "app": ""
+     },
+     {
+      "role": "Knit",
+      "name": "Grey lambswool crew",
+      "short": "grey crew",
+      "id": "m-uq-lamb-crew",
+      "app": ""
+     },
+     {
+      "role": "Tee",
+      "name": "White tee",
+      "short": "white tee",
+      "id": "v3-gu-white-tee",
+      "app": "v3-gu-white-tee"
+     },
+     {
+      "role": "Jeans",
+      "name": "Washed black orSlow jean",
+      "short": "black orSlow",
+      "id": "p-orslow-black-jean",
+      "app": "p-orslow-black-jean"
+     },
+     {
+      "role": "Shoes",
+      "name": "Black leather lace-ups",
+      "short": "black Docs",
+      "id": "s-docs-black",
+      "app": "s-docs-black"
+     },
+     {
+      "role": "Watch",
+      "name": "Gold Citizen Bullhead",
+      "short": "Bullhead",
+      "id": "m-citizen-bullhead-gold",
+      "app": "wish-f37d4b20af557a49caf3"
+     }
+    ],
+    "note": "Same knit and jeans: only the jacket and shoes change, both for wet ground.",
+    "suits": [
+     "rain",
+     "cooler"
+    ]
+   }
   },
   {
    "date": "2026-12-27",
@@ -238,7 +458,262 @@
      "app": "w-cartier-square-bracelet"
     }
    ],
-   "note": "Tuck the rugby all the way in and let the braided belt show. The black shoes keep it off the golf course."
+   "note": "Tuck the rugby all the way in and let the braided belt show. The black shoes keep it off the golf course.",
+   "second": {
+    "name": "Quilt over pine",
+    "img": "2026-12-27-b.jpg",
+    "sq": "2026-12-27-b-sq.jpg",
+    "asset": "6899a9ae2b836efc68b0e513fbedb720",
+    "pieces": [
+     {
+      "role": "Jacket",
+      "name": "Black quilted jacket",
+      "short": "Black quilt",
+      "id": "j146-patagonia-quilt-black",
+      "app": "j146-patagonia-quilt-black"
+     },
+     {
+      "role": "Rugby",
+      "name": "Pine crest rugby",
+      "short": "Pine rugby",
+      "id": "m-ald-crest-rugby-pine",
+      "app": "wish-621bbea3c264b0c8b00d"
+     },
+     {
+      "role": "Belt",
+      "name": "Brown braided belt",
+      "short": "braided belt",
+      "id": "m-uniqlo-leather-mesh-belt",
+      "app": "wish-180df9d82acdd477524b"
+     },
+     {
+      "role": "Jeans",
+      "name": "orSlow 105, classic blue",
+      "short": "orSlow 105",
+      "id": "m-orslow-105-classic-blue",
+      "app": ""
+     },
+     {
+      "role": "Shoes",
+      "name": "Black moc-toe derby",
+      "short": "black moc derbies",
+      "id": "s-black-moc",
+      "app": "s-black-moc"
+     },
+     {
+      "role": "Watch",
+      "name": "Steel Cartier Santos",
+      "short": "Santos",
+      "id": "w-cartier-square-bracelet",
+      "app": "w-cartier-square-bracelet"
+     }
+    ],
+    "note": "The rugby stays tucked. Add the black quilted jacket and swap the Sambas for the lug soles.",
+    "suits": [
+     "rain",
+     "cooler"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "name": "Black shell and blue",
+   "img": "2026-12-28.jpg",
+   "sq": "2026-12-28-sq.jpg",
+   "asset": "c525a252a70c36963bc32900eac2fdcc",
+   "pieces": [
+    {
+     "role": "Jacket",
+     "name": "Black Gore-Tex shell",
+     "short": "Black shell",
+     "id": "j146-stussy-goretex-black",
+     "app": "j146-stussy-goretex-black"
+    },
+    {
+     "role": "Knit",
+     "name": "Blue ribbed crew",
+     "short": "blue ribbed knit",
+     "id": "v5-aberc-sweaters",
+     "app": "v5-aberc-sweaters"
+    },
+    {
+     "role": "Tee",
+     "name": "White tee",
+     "short": "white tee",
+     "id": "v3-gu-white-tee",
+     "app": "v3-gu-white-tee"
+    },
+    {
+     "role": "Trousers",
+     "name": "Black pleated Daydrift",
+     "short": "black pleats",
+     "id": "daydrift-black",
+     "app": "daydrift-black"
+    },
+    {
+     "role": "Shoes",
+     "name": "Black leather lace-ups",
+     "short": "black Docs",
+     "id": "s-docs-black",
+     "app": "s-docs-black"
+    },
+    {
+     "role": "Watch",
+     "name": "Omega Speedmaster Reduced",
+     "short": "Omega",
+     "id": "w-omega-speedmaster-black",
+     "app": "w-omega-speedmaster-black"
+    }
+   ],
+   "note": "Ready for afternoon showers: the shell and lug soles take the wet, the blue knit is the one color.",
+   "second": {
+    "name": "Grey overshirt",
+    "img": "2026-12-28-b.jpg",
+    "sq": "2026-12-28-b-sq.jpg",
+    "asset": "f05cb3bef56392a7fc5ac293f34fe981",
+    "pieces": [
+     {
+      "role": "Overshirt",
+      "name": "Light grey overshirt",
+      "short": "Grey overshirt",
+      "id": "j146-kith-cream-textured",
+      "app": "j146-kith-cream-textured"
+     },
+     {
+      "role": "Tee",
+      "name": "White tee",
+      "short": "white tee",
+      "id": "v3-gu-white-tee",
+      "app": "v3-gu-white-tee"
+     },
+     {
+      "role": "Trousers",
+      "name": "Black pleated Daydrift",
+      "short": "black pleats",
+      "id": "daydrift-black",
+      "app": "daydrift-black"
+     },
+     {
+      "role": "Shoes",
+      "name": "Black retro runners",
+      "short": "black 471s",
+      "id": "s-nb-black",
+      "app": "s-nb-black"
+     },
+     {
+      "role": "Watch",
+      "name": "Omega Speedmaster Reduced",
+      "short": "Omega",
+      "id": "w-omega-speedmaster-black",
+      "app": "w-omega-speedmaster-black"
+     }
+    ],
+    "note": "If it stays dry: same trousers, with the light overshirt open over the tee.",
+    "suits": [
+     "dry",
+     "warmer"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "name": "Bedale and oxford",
+   "img": "2026-12-29.jpg",
+   "sq": "2026-12-29-sq.jpg",
+   "asset": "41889950ee385ca249da83ac2fa0d45d",
+   "pieces": [
+    {
+     "role": "Jacket",
+     "name": "Olive waxed Bedale",
+     "short": "Olive Bedale",
+     "id": "m-barbour-bedale",
+     "app": ""
+    },
+    {
+     "role": "Knit",
+     "name": "Grey lambswool V-neck",
+     "short": "grey V-neck",
+     "id": "m-uq-lamb-v",
+     "app": ""
+    },
+    {
+     "role": "Shirt",
+     "name": "White oxford shirt",
+     "short": "white oxford",
+     "id": "user-amazon-white-oxford",
+     "app": "user-amazon-white-oxford"
+    },
+    {
+     "role": "Trousers",
+     "name": "Navy pleated chinos",
+     "short": "navy chinos",
+     "id": "p-lulu-chino-pleated-navy",
+     "app": "p-lulu-chino-pleated-navy"
+    },
+    {
+     "role": "Shoes",
+     "name": "Brown City Derby",
+     "short": "City Derbies",
+     "id": "m-ts-city-derby-brown",
+     "app": "wish-fef11761acfbaae2ae1c"
+    },
+    {
+     "role": "Watch",
+     "name": "Steel Cartier Santos",
+     "short": "Santos",
+     "id": "w-cartier-square-bracelet",
+     "app": "w-cartier-square-bracelet"
+    }
+   ],
+   "note": "Waxed cotton for the showers, white collar outside the V.",
+   "second": {
+    "name": "Grey V and oxford",
+    "img": "2026-12-29-b.jpg",
+    "sq": "2026-12-29-b-sq.jpg",
+    "asset": "15c867730611e683fb28ae81eccd77ce",
+    "pieces": [
+     {
+      "role": "Knit",
+      "name": "Grey lambswool V-neck",
+      "short": "Grey V-neck",
+      "id": "m-uq-lamb-v",
+      "app": ""
+     },
+     {
+      "role": "Shirt",
+      "name": "White oxford shirt",
+      "short": "white oxford",
+      "id": "user-amazon-white-oxford",
+      "app": "user-amazon-white-oxford"
+     },
+     {
+      "role": "Trousers",
+      "name": "Navy pleated chinos",
+      "short": "navy chinos",
+      "id": "p-lulu-chino-pleated-navy",
+      "app": "p-lulu-chino-pleated-navy"
+     },
+     {
+      "role": "Shoes",
+      "name": "White canvas sneakers",
+      "short": "white Converse",
+      "id": "s-converse-white",
+      "app": "s-converse-white"
+     },
+     {
+      "role": "Watch",
+      "name": "Steel Cartier Santos",
+      "short": "Santos",
+      "id": "w-cartier-square-bracelet",
+      "app": "w-cartier-square-bracelet"
+     }
+    ],
+    "note": "If it stays dry: lose the jacket and lighten the shoes.",
+    "suits": [
+     "dry",
+     "warmer"
+    ]
+   }
   }
  ]
 }
